@@ -1,6 +1,6 @@
 # 👋 Olá! Me chamo Gustavo
 
-### 🚩 Possuo **2 anos de experiência** na área de Data Science, atuando nos nichos de produtos digitais (e-commerce) e saúde (riscos e atuarial).
+### 🚩 Possuo **2 anos de experiência** na área de Data Science, atuando nos nichos de produtos digitais para governo (e-commerce) e saúde (riscos e atuarial).
 
 > Transformo dados em decisões estratégicas conectando visão de negócio, análise, ciência e engenharia de dados. Para isso, utilizo tecnologias como: Python, SQL, Databricks, Power BI e Cloud para gerar valor real às organizações.
 
